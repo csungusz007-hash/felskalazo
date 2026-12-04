@@ -1,0 +1,4 @@
+dxcam
+glfw
+moderngl
+numpy
